@@ -24,10 +24,10 @@ repository               : "nathanielccampbell/nathanielccampbell.github.io"
 author:
   # Biographic information
   avatar           : "avatar-C-calibration-dark.png"
-  name             : "Your Sidebar Name"
+  name             : "Nathaniel C. Campbell"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
+  bio              : "A Computer Science student interested in a PhD in AI science."
+  location         : "Yakima, Washington"
   employer         : "Red Brick University"
   uri              : # URL
   email            : "none@example.org" 
